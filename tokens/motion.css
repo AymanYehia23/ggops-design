@@ -1,0 +1,16 @@
+/* GGOps — motion explains hierarchy/state; never required to complete a task */
+:root {
+  --duration-feedback: 120ms;   /* @kind other */
+  --duration-transition: 180ms; /* @kind other */
+  --duration-panel: 260ms;      /* @kind other */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1); /* @kind other */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

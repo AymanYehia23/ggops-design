@@ -1,0 +1,43 @@
+/* GGOps — Precision Console color tokens
+   Source: Brand & Design System v1.0 (11 July 2026) */
+:root {
+  /* Base palette */
+  --ggops-ink: #0B1020;      /* primary dark foundation */
+  --ggops-console: #111A2E;  /* raised dark surface */
+  --ggops-panel: #17233B;    /* cards / secondary dark panels */
+  --ggops-line: #2A3855;     /* borders/dividers on dark surfaces */
+  --ggops-paper: #F6F8FC;    /* primary light surface */
+  --ggops-white: #FFFFFF;
+  --ggops-muted-dark: #B7C3D9;  /* secondary text on Ops Ink */
+  --ggops-muted-light: #52627C; /* secondary text on Paper */
+
+  --ggops-cyan: #28D7E6;   /* Control Cyan — the only general primary-action color */
+  --ggops-amber: #FFB547;  /* Signal Amber — live/timed/warning-adjacent, rare accent only */
+  --ggops-success: #2DD4A7;
+  --ggops-warning: #F6C85F;
+  --ggops-error: #FF6B7A;
+
+  /* Semantic aliases */
+  --surface-canvas-dark: var(--ggops-ink);
+  --surface-raised-dark: var(--ggops-console);
+  --surface-panel-dark: var(--ggops-panel);
+  --surface-canvas-light: var(--ggops-paper);
+  --surface-card-light: var(--ggops-white);
+  --border-default: var(--ggops-line);
+  --border-default-light: #DCE3F0;
+
+  --text-on-dark-primary: var(--ggops-white);
+  --text-on-dark-secondary: var(--ggops-muted-dark);
+  --text-on-light-primary: var(--ggops-ink);
+  --text-on-light-secondary: var(--ggops-muted-light);
+
+  --color-primary: var(--ggops-cyan);      /* action, selection, active nav, focus */
+  --color-primary-text: var(--ggops-ink);  /* text/icon color when placed ON primary */
+  --color-accent: var(--ggops-amber);      /* live/timer/warning-adjacent/rare accent */
+  --color-success: var(--ggops-success);
+  --color-warning: var(--ggops-warning);
+  --color-error: var(--ggops-error);
+
+  --focus-ring-color: var(--ggops-cyan);
+  --focus-ring-width: 3px;
+}

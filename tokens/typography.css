@@ -1,0 +1,26 @@
+/* GGOps — Precision Console type tokens */
+:root {
+  --font-latin: "IBM Plex Sans", system-ui, sans-serif;
+  --font-arabic: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Desktop scale: size/line-height */
+  --text-display-size: 48px; --text-display-lh: 56px; --text-display-weight: 700;
+  --text-h1-size: 40px;      --text-h1-lh: 48px;      --text-h1-weight: 700;
+  --text-h2-size: 32px;      --text-h2-lh: 40px;      --text-h2-weight: 600;
+  --text-h3-size: 24px;      --text-h3-lh: 32px;      --text-h3-weight: 600;
+  --text-body-size: 16px;    --text-body-lh: 24px;    --text-body-weight: 400;
+  --text-label-size: 14px;   --text-label-lh: 20px;   --text-label-weight: 600;
+  --text-caption-size: 12px; --text-caption-lh: 16px; --text-caption-weight: 400;
+
+  /* Compact scale (dense/mobile contexts) */
+  --text-display-size-compact: 40px; --text-display-lh-compact: 48px;
+  --text-h1-size-compact: 32px;      --text-h1-lh-compact: 40px;
+  --text-h2-size-compact: 28px;      --text-h2-lh-compact: 36px;
+  --text-h3-size-compact: 22px;      --text-h3-lh-compact: 30px;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+}

@@ -1,0 +1,18 @@
+<!-- @dsCard group="Colors" viewport="700x180" name="Action + Semantic" subtitle="Cyan leads; Amber means something; status colors" -->
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;font-family:var(--font-latin);background:var(--ggops-ink);}
+  .grid{display:grid;grid-template-columns:repeat(5,1fr);height:180px;}
+  .sw{display:flex;flex-direction:column;justify-content:flex-end;padding:10px;box-sizing:border-box;font-size:12px;color:#0B1020;}
+  .sw b{font-size:12px;} .sw span{opacity:.75;font-family:var(--font-mono);font-size:11px;}
+</style></head>
+<body>
+<div class="grid">
+  <div class="sw" style="background:var(--ggops-cyan);"><b>Control Cyan</b><span>#28D7E6 — primary/focus</span></div>
+  <div class="sw" style="background:var(--ggops-amber);"><b>Signal Amber</b><span>#FFB547 — live/timer/warn</span></div>
+  <div class="sw" style="background:var(--ggops-success);"><b>Success</b><span>#2DD4A7</span></div>
+  <div class="sw" style="background:var(--ggops-warning);"><b>Warning</b><span>#F6C85F</span></div>
+  <div class="sw" style="background:var(--ggops-error);color:#fff;"><b>Error</b><span>#FF6B7A</span></div>
+</div>
+</body></html>

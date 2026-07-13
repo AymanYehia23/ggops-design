@@ -1,0 +1,7 @@
+/* GGOps — prefer border/surface changes over diffuse shadow.
+   Cashier cards & tables stay flat; only overlays raise. */
+:root {
+  --shadow-none: none;
+  --shadow-overlay: 0 12px 32px rgb(3 8 20 / 24%);
+  --shadow-focus-ring: 0 0 0 var(--focus-ring-width) var(--focus-ring-color);
+}

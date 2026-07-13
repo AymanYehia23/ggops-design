@@ -1,0 +1,48 @@
+<!-- @dsCard group="Components" viewport="700x420" name="Forms: Input, Select, Checkbox, Radio, Switch" subtitle="Labels always visible; placeholders are hints" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<style>body{margin:0;background:var(--surface-canvas-dark);padding:20px;font-family:var(--font-latin);} .row{display:flex;gap:20px;margin-bottom:16px;flex-wrap:wrap;} .col{display:flex;flex-direction:column;gap:10px;}</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+const { Input, Select, Checkbox, Radio, Switch } = window.GGOpsDesignSystem_842391;
+function Demo() {
+  const [mode, setMode] = React.useState("hourly");
+  return (
+    <div>
+      <div className="row">
+        <Input label="Station name" placeholder="Station 08" />
+        <Input label="Discount %" type="number" error="Must be between 0 and 100" />
+        <Select label="Station type" options={[{value:"ps5",label:"PlayStation 5"},{value:"pc",label:"PC"},{value:"vr",label:"VR"}]} />
+      </div>
+      <div className="row">
+        <div className="col">
+          <Checkbox label="Print thermal receipt" checked readOnly />
+          <Checkbox label="Auto-close shift" checked={false} readOnly />
+          <Checkbox label="Disabled option" disabled />
+        </div>
+        <div className="col">
+          <Radio name="billing" label="Hourly" checked={mode==="hourly"} onChange={() => setMode("hourly")} />
+          <Radio name="billing" label="Fixed" checked={mode==="fixed"} onChange={() => setMode("fixed")} />
+          <Radio name="billing" label="Per-use" checked={mode==="peruse"} onChange={() => setMode("peruse")} />
+        </div>
+        <div className="col">
+          <Switch label="Enable offline mode" checked readOnly />
+          <Switch label="Arabic descriptor" checked={false} readOnly />
+        </div>
+      </div>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById("root")).render(<Demo />);
+</script>
+</body>
+</html>

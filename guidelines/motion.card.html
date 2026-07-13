@@ -1,0 +1,17 @@
+<!-- @dsCard group="Spacing" viewport="700x120" name="Motion Durations" subtitle="120 feedback · 180 transition · 260 panel — reduced-motion respected" -->
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+body{margin:0;background:var(--ggops-ink);padding:20px;box-sizing:border-box;font-family:var(--font-mono);color:var(--ggops-muted-dark);font-size:12px;}
+.dot{width:16px;height:16px;border-radius:50%;background:var(--ggops-cyan);margin:0 auto 8px;animation:pulse 2s var(--ease-standard) infinite;}
+.row{display:flex;gap:40px;text-align:center;}
+.d1 .dot{animation-duration:0.6s;} .d2 .dot{animation-duration:0.9s;} .d3 .dot{animation-duration:1.3s;}
+@keyframes pulse { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.3;transform:scale(.7);} }
+</style></head>
+<body>
+<div class="row">
+  <div class="d1"><div class="dot"></div>120ms feedback</div>
+  <div class="d2"><div class="dot"></div>180ms transition</div>
+  <div class="d3"><div class="dot"></div>260ms panel</div>
+</div>
+</body></html>

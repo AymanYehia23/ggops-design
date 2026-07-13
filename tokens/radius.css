@@ -1,0 +1,8 @@
+/* GGOps — radius signals hierarchy */
+:root {
+  --radius-control: 6px;   /* small controls: buttons, inputs, checkboxes */
+  --radius-card: 10px;     /* cards and fields */
+  --radius-feature: 16px;  /* feature surfaces */
+  --radius-marketing: 24px;/* major marketing panels */
+  --radius-pill: 999px;    /* pills, avatars */
+}
